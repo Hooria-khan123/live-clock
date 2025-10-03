@@ -1,0 +1,41 @@
+  body {
+  background-color: #0f0f0f ;
+  font-family: 'Orbitron', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+
+.container {
+  padding: 40px;
+  border: 2px solid #00ffff;
+  border-radius: 15px;
+  background: #1a1a1a;
+  color: #00ffff;
+  text-align: center;
+  box-shadow: 0 0 25px #00ffff, 0 0 60px #00ffff25;
+  transition: transform 0.2s ease-in-out;
+}
+
+.container:hover {
+  transform: scale(1.02);
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+  color: #ff00ff;
+  text-shadow: 0 0 8px #ff00ff88;
+}
+
+.timer p {
+  font-size: 1.8rem;
+  margin: 15px 0;
+}
+
+strong {
+  color: #00ff9c;
+}
